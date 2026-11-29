@@ -19,6 +19,8 @@ I'm a full stack software engineer. I work mainly with TypeScript and React on t
 
 In my own time I build open source developer tools. They range from a self-hosted feature flag platform to small macOS utilities that remove everyday friction.
 
+AI coding tools such as Claude and Codex are a regular part of how I design, build and review software. Lately I've also been learning 3D modeling in Blender.
+
 ## Featured Projects
 
 | Project | What it is | Built with |
@@ -43,9 +45,18 @@ More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
 
 <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,bash,npm" alt="Docker, Git, GitHub, GitLab, Linux, Bash, npm"/>
 
+**AI-assisted development**
+
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+<img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex"/>
+
 **Also worked with**
 
 <img src="https://skillicons.dev/icons?i=java,godot" alt="Java, Godot"/>
+
+**Currently learning**
+
+<img src="https://skillicons.dev/icons?i=blender" alt="Blender"/>
 
 ## GitHub Stats
 
