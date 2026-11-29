@@ -60,11 +60,11 @@ Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [switchboard websit
 
 **Backend and databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,django,postgres,mysql" alt="Node.js, Python, FastAPI, Django, PostgreSQL, MySQL"/>
+<img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,django,postgres,mysql,supabase,appwrite" alt="Node.js, Python, FastAPI, Django, PostgreSQL, MySQL, Supabase, Appwrite"/>
 
-**DevOps and tools**
+**Cloud, DevOps and tools**
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,bitbucket,linux,bash,npm" alt="Docker, Git, GitHub, GitLab, Bitbucket, Linux, Bash, npm"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,gitlab,bitbucket,linux,bash,npm" alt="AWS, Google Cloud, Docker, Git, GitHub, GitLab, Bitbucket, Linux, Bash, npm"/>
 
 **Project management**
 
@@ -79,11 +79,7 @@ Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [switchboard websit
 
 **Also worked with**
 
-<img src="https://skillicons.dev/icons?i=java,godot" alt="Java, Godot"/>
-
-**Currently learning**
-
-<img src="https://skillicons.dev/icons?i=blender" alt="Blender"/>
+<img src="https://skillicons.dev/icons?i=java,godot,blender" alt="Java, Godot, Blender"/>
 
 ## GitHub Stats
 
