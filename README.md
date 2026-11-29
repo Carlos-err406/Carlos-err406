@@ -23,13 +23,34 @@ AI coding tools such as Claude and Codex are a regular part of how I design, bui
 
 ## Featured Projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **[chess-lib](https://github.com/Carlos-err406/chess-lib)** | A framework-agnostic chess engine with zero runtime dependencies, React hooks that bind it to any UI, and a canvas demo. Published on npm as `@chess-lib/core` and `@chess-lib/react-hooks`. [Live demo](https://chess-lib-demo.vercel.app) | TypeScript, React, Konva |
-| **[switchboard](https://github.com/Carlos-err406/switchboard)** | A self-hosted feature flag platform. Flags update in realtime over WebSocket, with an admin dashboard, audit logs, and SDKs for the browser, React, and edge runtimes. [Website](https://switchboard-landing-ten.vercel.app) | TypeScript, Convex, TanStack Start |
-| **[adderall](https://github.com/Carlos-err406/adderall)** | A macOS command line tool that keeps a Mac awake with the lid closed, so long-running builds and AI agents keep going. Installs with Homebrew and integrates with SwiftBar and Raycast. | Shell, Swift |
+<div align="center">
+  <a href="https://chess-lib-demo.vercel.app">
+    <img src="./assets/chess-lib-demo.png" width="720" alt="chess-lib demo: a chess board rendered on canvas next to a move history panel, undo and redo controls, and captured pieces"/>
+  </a>
+  <br/>
+  <sub>chess-lib, a TypeScript chess engine with a canvas demo. <a href="https://chess-lib-demo.vercel.app">Try the live demo</a>.</sub>
+  <br/><br/>
+  <a href="https://github.com/Carlos-err406/chess-lib">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-dark.svg"/>
+      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-light.svg" alt="chess-lib repository card"/>
+    </picture>
+  </a>
+  <a href="https://github.com/Carlos-err406/switchboard">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-switchboard-dark.svg"/>
+      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-switchboard-light.svg" alt="switchboard repository card"/>
+    </picture>
+  </a>
+  <a href="https://github.com/Carlos-err406/adderall">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-dark.svg"/>
+      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-light.svg" alt="adderall repository card"/>
+    </picture>
+  </a>
+</div>
 
-More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
+Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [switchboard website](https://switchboard-landing-ten.vercel.app). More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
 
 ## Tech Stack
 
@@ -69,17 +90,26 @@ More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
 <div align="center">
   <a href="https://github.com/Carlos-err406">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=carlos-err406&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=github_dark"/>
-      <img height="165" src="https://github-readme-stats.vercel.app/api?username=carlos-err406&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=default" alt="GitHub stats"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/stats-dark.svg"/>
+      <img height="180" src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/stats-light.svg" alt="GitHub stats"/>
     </picture>
   </a>
   <a href="https://github.com/Carlos-err406?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=carlos-err406&layout=compact&hide_border=true&bg_color=00000000&theme=github_dark"/>
-      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlos-err406&layout=compact&hide_border=true&bg_color=00000000&theme=default" alt="Most used languages"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/top-langs-dark.svg"/>
+      <img height="180" src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/top-langs-light.svg" alt="Most used languages"/>
+    </picture>
+  </a>
+  <br/>
+  <a href="https://github.com/Carlos-err406">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/streak-dark.svg"/>
+      <img height="180" src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/streak-light.svg" alt="Contribution streak"/>
     </picture>
   </a>
 </div>
+
+<sub>Cards are regenerated daily by a <a href=".github/workflows/readme-cards.yml">GitHub Action</a> in this repository.</sub>
 
 ## Get in Touch
 
