@@ -1,90 +1,69 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="125"/>
-
-  <div id="badges" align="center">
-    <a href="https://www.linkedin.com/in/carlos-daniel-vilaseca-illnait">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://github.com/Carlos-err406?tab=repositories">
-      <img src="https://img.shields.io/badge/Portfolio-GitHub-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio"/>
-    </a>
-  </div>
-
-  <img src="https://komarev.com/ghpvc/?username=carlos-err406&style=flat-square&color=blue" alt=""/>
-
-  <h1>
-    Carlos Daniel Vilaseca Illnait
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-  </h1>
-
-  **Fullstack Developer | Software Engineer**
-</div>
-
-## 💼 About Me
-
-🔭 **Software Engineer** building robust solutions across the stack
-- Passionate about clean code and scalable architectures
-- Comfortable with any tech stack to solve problems
-
-## 🔥 My Stats
-
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=carlos-err406&theme=transparent&hide_border=true&card_width=900)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=carlos-err406&layout=compact&theme=transparent&hide_border=true&card_width=900)](https://github.com/Carlos-err406)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=carlos-err406&show_icons=true&theme=transparent&hide_border=true&card_width=900&include_all_commits=true)
-
-## 🛠️ Tech Stack
-
-### Frontend
-<div>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/typescript/typescript-plain.svg" title="TypeScript" alt="typescript" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original.svg" title="React" alt="react" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nextjs/nextjs-original.svg" title="Next.js" alt="nextjs" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/tailwindcss/tailwindcss-plain.svg" title="Tailwind CSS" alt="tailwind" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/svelte/svelte-original.svg" title="Svelte" alt="svelte" width="40" height="40"/>&nbsp;
-      <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-original.svg" title="JS" alt="js" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/html5/html5-original.svg" title="HTML5" alt="html5" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/css3/css3-original.svg" title="CSS" alt="css" width="40" height="40"/>&nbsp;
-</div>
-
-### Backend & Databases
-<div>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-original.svg" title="Node.js" alt="nodejs" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/python/python-original.svg" title="Python" alt="python" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="fastapi" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/django/django-plain.svg" title="Django" alt="django" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="postgresql" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/mysql/mysql-original.svg" title="MySQL" alt="mysql" width="40" height="40"/>&nbsp;
-</div>
-
-### DevOps & Tools
-<div>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/docker/docker-original.svg" title="Docker" alt="docker" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/git/git-original.svg" title="Git" alt="git" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/github/github-original.svg" title="GitHub" alt="github" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/gitlab/gitlab-original.svg" title="GitLab" alt="gitlab" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/linux/linux-original.svg" title="Linux" alt="linux" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/bash/bash-original.svg" title="Bash" alt="bash" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/npm/npm-original-wordmark.svg" title="npm" alt="npm" width="40" height="40"/>&nbsp;
-</div>
-
-## Other Languages & Frameworks
-<div>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/java/java-original.svg" title="Java" alt="java" width="40" height="40"/>&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/godot/godot-original.svg" title="Godot" alt="godot" width="40" height="40"/>&nbsp;
-</div>
-
-## 🎯 What I'm Focused On
-
-- 🔄 Building anything with any tech stack - I'm a software engineer
-- 🚀 Optimizing performance and developer experience
-- 📖 Contributing to documentation and knowledge sharing
-
 <div align="center">
 
-**Let's connect and build something amazing!**
+# Carlos Daniel Vilaseca Illnait
 
-[LinkedIn](https://www.linkedin.com/in/carlos-daniel-vilaseca-illnait) • [GitHub](https://github.com/Carlos-err406)
+**Full Stack Software Engineer**
+
+<a href="https://www.linkedin.com/in/carlos-daniel-vilaseca-illnait">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Carlos-err406?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/>
+</a>
 
 </div>
+
+## About
+
+I'm a full stack software engineer. I work mainly with TypeScript and React on the frontend and with Node.js or Python on the backend, and I pick up whatever else a problem calls for.
+
+In my own time I build open source developer tools. They range from a self-hosted feature flag platform to small macOS utilities that remove everyday friction.
+
+## Featured Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[chess-lib](https://github.com/Carlos-err406/chess-lib)** | A framework-agnostic chess engine with zero runtime dependencies, React hooks that bind it to any UI, and a canvas demo. Published on npm as `@chess-lib/core` and `@chess-lib/react-hooks`. [Live demo](https://chess-lib-demo.vercel.app) | TypeScript, React, Konva |
+| **[switchboard](https://github.com/Carlos-err406/switchboard)** | A self-hosted feature flag platform. Flags update in realtime over WebSocket, with an admin dashboard, audit logs, and SDKs for the browser, React, and edge runtimes. [Website](https://switchboard-landing-ten.vercel.app) | TypeScript, Convex, TanStack Start |
+| **[adderall](https://github.com/Carlos-err406/adderall)** | A macOS command line tool that keeps a Mac awake with the lid closed, so long-running builds and AI agents keep going. Installs with Homebrew and integrates with SwiftBar and Raycast. | Shell, Swift |
+
+More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
+
+## Tech Stack
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,tailwind,html,css" alt="TypeScript, JavaScript, React, Next.js, Svelte, Tailwind CSS, HTML, CSS"/>
+
+**Backend and databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,django,postgres,mysql" alt="Node.js, Python, FastAPI, Django, PostgreSQL, MySQL"/>
+
+**DevOps and tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,bash,npm" alt="Docker, Git, GitHub, GitLab, Linux, Bash, npm"/>
+
+**Also worked with**
+
+<img src="https://skillicons.dev/icons?i=java,godot" alt="Java, Godot"/>
+
+## GitHub Stats
+
+<div align="center">
+  <a href="https://github.com/Carlos-err406">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=carlos-err406&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=github_dark"/>
+      <img height="165" src="https://github-readme-stats.vercel.app/api?username=carlos-err406&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&theme=default" alt="GitHub stats"/>
+    </picture>
+  </a>
+  <a href="https://github.com/Carlos-err406?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=carlos-err406&layout=compact&hide_border=true&bg_color=00000000&theme=github_dark"/>
+      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlos-err406&layout=compact&hide_border=true&bg_color=00000000&theme=default" alt="Most used languages"/>
+    </picture>
+  </a>
+</div>
+
+## Get in Touch
+
+I'm happy to talk about engineering roles, freelance projects, or any of the tools above. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/carlos-daniel-vilaseca-illnait).
