@@ -64,18 +64,22 @@ Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [switchboard websit
 
 **Cloud, DevOps and tools**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,gitlab,bitbucket,linux,bash,npm" alt="AWS, Google Cloud, Docker, Git, GitHub, GitLab, Bitbucket, Linux, Bash, npm"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,gitlab,bitbucket,linux" alt="AWS, Google Cloud, Docker, Git, GitHub, GitLab, Bitbucket, Linux"/>
 
 **Project management**
 
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-<img src="https://img.shields.io/badge/Redmine-B32024?style=for-the-badge&logo=redmine&logoColor=white" alt="Redmine"/>
-<img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white" alt="Asana"/>
+<p>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+  <img src="https://img.shields.io/badge/Redmine-B32024?style=for-the-badge&logo=redmine&logoColor=white" alt="Redmine"/>
+  <img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white" alt="Asana"/>
+</p>
 
 **AI-assisted development**
 
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
-<img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex"/>
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex"/>
+</p>
 
 **Also worked with**
 
