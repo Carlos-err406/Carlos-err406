@@ -43,7 +43,13 @@ More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
 
 **DevOps and tools**
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,bash,npm" alt="Docker, Git, GitHub, GitLab, Linux, Bash, npm"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,bitbucket,linux,bash,npm" alt="Docker, Git, GitHub, GitLab, Bitbucket, Linux, Bash, npm"/>
+
+**Project management**
+
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+<img src="https://img.shields.io/badge/Redmine-B32024?style=for-the-badge&logo=redmine&logoColor=white" alt="Redmine"/>
+<img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white" alt="Asana"/>
 
 **AI-assisted development**
 
