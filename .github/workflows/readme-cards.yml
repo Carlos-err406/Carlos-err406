@@ -1,0 +1,159 @@
+name: Update README cards
+
+# Generates the stats cards shown in README.md and publishes them to the
+# `stats` branch. The README embeds them from there, so they never depend on a
+# rate-limited public instance and never add commits to master.
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # once a day
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [.github/workflows/readme-cards.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-cards
+  cancel-in-progress: true
+
+env:
+  LIGHT: theme=default&bg_color=00000000
+  DARK: theme=github_dark&bg_color=00000000
+  STATS: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true
+  LANGS: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true
+  PIN: username=${{ github.repository_owner }}&show_owner=false&description_lines_count=3
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Stats (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: ${{ env.STATS }}&${{ env.LIGHT }}
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Stats (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: ${{ env.STATS }}&${{ env.DARK }}
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: ${{ env.LANGS }}&${{ env.LIGHT }}
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: ${{ env.LANGS }}&${{ env.DARK }}
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: chess-lib (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=chess-lib&${{ env.LIGHT }}&border_color=d0d7de
+          path: profile/pin-chess-lib-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: chess-lib (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=chess-lib&${{ env.DARK }}&border_color=30363d
+          path: profile/pin-chess-lib-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: switchboard (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=switchboard&${{ env.LIGHT }}&border_color=d0d7de
+          path: profile/pin-switchboard-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: switchboard (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=switchboard&${{ env.DARK }}&border_color=30363d
+          path: profile/pin-switchboard-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: adderall (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=adderall&${{ env.LIGHT }}&border_color=d0d7de
+          path: profile/pin-adderall-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: adderall (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=adderall&${{ env.DARK }}&border_color=30363d
+          path: profile/pin-adderall-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      # The streak card has no generator action, so keep a copy of the hosted
+      # one. If the service is down, reuse the copy already on the stats branch.
+      - name: Streak (light and dark)
+        env:
+          USERNAME: ${{ github.repository_owner }}
+          PREVIOUS: https://raw.githubusercontent.com/${{ github.repository }}/stats
+        run: |
+          base="https://streak-stats.demolab.com/?user=${USERNAME}&hide_border=true&background=00000000"
+          light="ring=2f80ed&fire=4c71f2&currStreakNum=434d58&sideNums=434d58&currStreakLabel=2f80ed&sideLabels=2f80ed&dates=6e7781&stroke=d0d7de"
+          dark="ring=58a6ff&fire=1f6feb&currStreakNum=c3d1d9&sideNums=c3d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e&stroke=30363d"
+
+          fetch() { # fetch <name> <colors>
+            local out="profile/$1.svg"
+            if curl -fsS --retry 3 --max-time 30 -o "$out" "${base}&$2" && grep -q "Current Streak" "$out"; then
+              return 0
+            fi
+            echo "::warning::Streak service unavailable, reusing the previous $1.svg"
+            curl -fsS --max-time 30 -o "$out" "${PREVIOUS}/$1.svg" && grep -q "Current Streak" "$out"
+          }
+
+          fetch streak-light "$light"
+          fetch streak-dark "$dark"
+
+      - name: Publish to the stats branch
+        working-directory: profile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls -la
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update README cards"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats
