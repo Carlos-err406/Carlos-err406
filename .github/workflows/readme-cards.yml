@@ -140,6 +140,24 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: audio-freq-visualizer (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=audio-freq-visualizer&${{ env.LIGHT }}&border_color=d0d7de
+          path: profile/pin-audio-freq-visualizer-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: audio-freq-visualizer (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: ${{ env.PIN }}&repo=audio-freq-visualizer&${{ env.DARK }}&border_color=30363d
+          path: profile/pin-audio-freq-visualizer-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       # The streak card has no generator action, so keep a copy of the hosted
       # one. If the service is down, reuse the copy already on the stats branch.
       - name: Streak (light and dark)

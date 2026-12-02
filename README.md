@@ -10,6 +10,7 @@
 <a href="https://github.com/Carlos-err406?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/>
 </a>
+<img src="https://komarev.com/ghpvc/?username=Carlos-err406&style=for-the-badge&color=2f80ed&label=Profile+views" alt="Profile views"/>
 
 </div>
 
@@ -24,33 +25,14 @@ AI coding tools such as Claude and Codex are a regular part of how I design, bui
 ## Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Carlos-err406/chess-lib">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-dark.svg"/>
-      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-light.svg" alt="chess-lib repository card"/>
-    </picture>
-  </a>
-  <a href="https://github.com/Carlos-err406/switchboard">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-switchboard-dark.svg"/>
-      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-switchboard-light.svg" alt="switchboard repository card"/>
-    </picture>
-  </a>
-  <a href="https://github.com/Carlos-err406/adderall">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-dark.svg"/>
-      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-light.svg" alt="adderall repository card"/>
-    </picture>
-  </a>
-  <a href="https://github.com/Carlos-err406/vanilla-captcha">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-vanilla-captcha-dark.svg"/>
-      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-vanilla-captcha-light.svg" alt="vanilla-captcha repository card"/>
-    </picture>
-  </a>
+  <a href="https://github.com/Carlos-err406/chess-lib"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-dark.svg"/><img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-light.svg" alt="chess-lib repository card"/></picture></a>
+  <a href="https://github.com/Carlos-err406/switchboard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-switchboard-dark.svg"/><img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-switchboard-light.svg" alt="switchboard repository card"/></picture></a>
+  <a href="https://github.com/Carlos-err406/adderall"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-dark.svg"/><img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-light.svg" alt="adderall repository card"/></picture></a>
+  <a href="https://github.com/Carlos-err406/vanilla-captcha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-vanilla-captcha-dark.svg"/><img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-vanilla-captcha-light.svg" alt="vanilla-captcha repository card"/></picture></a>
+  <a href="https://github.com/Carlos-err406/audio-freq-visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-audio-freq-visualizer-dark.svg"/><img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-audio-freq-visualizer-light.svg" alt="audio-freq-visualizer repository card"/></picture></a>
 </div>
 
-Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [vanilla-captcha demo](https://vanilla-captcha-demo.vercel.app) · [switchboard website](https://switchboard-landing-ten.vercel.app). More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
+Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [vanilla-captcha demo](https://vanilla-captcha-demo.vercel.app) · [audio visualizer demo](https://carlos-err406.github.io/audio-freq-visualizer/) · [switchboard website](https://switchboard-landing-ten.vercel.app). More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
 
 ## Tech Stack
 
