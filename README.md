@@ -24,12 +24,6 @@ AI coding tools such as Claude and Codex are a regular part of how I design, bui
 ## Featured Projects
 
 <div align="center">
-  <a href="https://chess-lib-demo.vercel.app">
-    <img src="./assets/chess-lib-demo.png" width="720" alt="chess-lib demo: a chess board rendered on canvas next to a move history panel, undo and redo controls, and captured pieces"/>
-  </a>
-  <br/>
-  <sub>chess-lib, a TypeScript chess engine with a canvas demo. <a href="https://chess-lib-demo.vercel.app">Try the live demo</a>.</sub>
-  <br/><br/>
   <a href="https://github.com/Carlos-err406/chess-lib">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-chess-lib-dark.svg"/>
@@ -48,9 +42,15 @@ AI coding tools such as Claude and Codex are a regular part of how I design, bui
       <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-adderall-light.svg" alt="adderall repository card"/>
     </picture>
   </a>
+  <a href="https://github.com/Carlos-err406/vanilla-captcha">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-vanilla-captcha-dark.svg"/>
+      <img src="https://raw.githubusercontent.com/Carlos-err406/Carlos-err406/stats/pin-vanilla-captcha-light.svg" alt="vanilla-captcha repository card"/>
+    </picture>
+  </a>
 </div>
 
-Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [switchboard website](https://switchboard-landing-ten.vercel.app). More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
+Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [vanilla-captcha demo](https://vanilla-captcha-demo.vercel.app) · [switchboard website](https://switchboard-landing-ten.vercel.app). More in my [repositories](https://github.com/Carlos-err406?tab=repositories).
 
 ## Tech Stack
 
