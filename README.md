@@ -95,8 +95,6 @@ Live: [chess-lib demo](https://chess-lib-demo.vercel.app) · [vanilla-captcha de
   </a>
 </div>
 
-<sub>Cards are regenerated daily by a <a href=".github/workflows/readme-cards.yml">GitHub Action</a> in this repository.</sub>
-
 ## Get in Touch
 
 I'm happy to talk about engineering roles, freelance projects, or any of the tools above. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/carlos-daniel-vilaseca-illnait).
